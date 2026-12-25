@@ -1,228 +1,110 @@
+{{-- Current gateways are the ones SciGaP runs, linked to their own address.
+     Previous gateways link only to a working successor or project site. Links checked 2026-12-25. --}}
+<?php
+$currentGateways = [
+    ['AMOS Gateway', 'Atomic, Molecular, and Optical Physics', 'https://amos-gateway.org/'],
+    ['Enveomics Gateway', 'Microbial Genomics', 'https://enveomics.scigap.org/'],
+    ['GeoGateway', 'Geo Science', 'https://geo.scigap.org/'],
+    ['InterACTWEL Science Gateway', 'Natural Resources Management Decisions Support', 'https://js2.interactwel.scigap.org/'],
+    ['MiGA Gateway', 'Microbial Genomics', 'https://gateway.microbial-genomes.org/'],
+    ['SciGaP Testing Portal', 'Computer & Information Science & Engineering', 'https://portal.scigap.org/'],
+    ['SEAGrid Gateway', 'Chemistry & Engineering', 'https://seagrid.org/'],
+    ['SimVascular Gateway', 'Cardiovascular Simulation', 'https://gateway.simvascular.org/'],
+    ['SMILES Gateway', 'Chemistry', 'https://js2.smiles.scigap.org/'],
+    ['SnowVision Gateway', 'Archaeology', 'https://snowvision.scigap.org/'],
+    ['UltraScan Gateway', 'Biophysics', 'https://django.ultrascan.scigap.org/'],
+];
+$previousGateways = [
+    'Domain and Application Gateways' => [
+        ['BCB Gateway', 'Medicine'],
+        ['ChemCompute', 'Chemistry', 'https://chemcompute.org/', 'ChemCompute'],
+        ['CIPRES Gateway', 'Systematic & Population Biology', 'https://www.phylo.org/', 'CIPRES'],
+        ['Computational Systems Biology Group (CSBG) Gateway', 'Biological Science', 'https://www.brylinski.org/', 'Brylinski Lab'],
+        ['Data Discovery Studio', 'Geoscience', 'https://github.com/CINERGI', 'Project code'],
+        ['DELTA Gateway', 'Applied Topology in Chemistry'],
+        ['Distant Reader Gateway', 'Library Science', 'https://github.com/ericleasemorgan/reader', 'Project code'],
+        ['dREG Gateway', 'Genetics & Nucleic Acids', 'https://dreg.dnasequence.org/', 'dREG'],
+        ['Electron-Phonon-Wannier (EPW) Gateway', 'Material Science', 'https://epw-code.org/', 'EPW code'],
+        ['Immune Portal', 'Medicine'],
+        ['Indiana Future Water Gateway', 'Hydrology', 'https://futurewater.indiana.edu/', 'FutureWater'],
+        ['IU Nano Confinement Gateway', 'Materials Research', 'https://softmaterialslab.github.io/nanoconfinement-md/', 'Project site'],
+        ['Longitudinal GWAS Gateway', 'Biostatistics'],
+        ['NextGen Thermodynamics Database Gateway', 'Geochemistry & Environmental Science', 'https://models.earth.indiana.edu/', 'Geochemical Modeling Gateway'],
+        ['NSG Gateway', 'Neuroscience Biology', 'https://www.nsgportal.org/', 'NSG portal'],
+        ['Phasta Gateway', 'Mechanical Engineering', 'https://github.com/PHASTA/phasta', 'PHASTA code'],
+        ['Prostate Cancer Prediction Gateway', 'Health Science'],
+        ['QUSP Gateway, Colorado School of Mines', 'Quantum Simulation'],
+        ['RegSNPs Gateway', 'Medicine', 'https://regsnps-intron.ccbb.indianapolis.iu.edu/', 'regSNP-intron'],
+        ['Searching-SRA Gateway', 'Bio-informatics and Biology', 'https://github.com/linsalrob/SearchSRA', 'Project code'],
+        ['SimCCS Gateway', 'Geology Survey', 'https://www.lanl.gov/engage/organizations/cels/ees-division/scientific-software/simccs', 'SimCCS at Los Alamos'],
+        ['Single Cell RNA Sequencing Gateway', 'Genetic Science', 'https://github.com/jingshuw/SAVERX', 'SAVER-X code'],
+        ['SMALTR Gateway', 'Chemistry'],
+        ['TopPIC Gateway', 'Medicine', 'https://www.toppic.org/software/toppic/', 'TopPIC Suite'],
+    ],
+    'Campus Gateways' => [
+        ['Georgia Institute of Technology', 'Generic Applications', 'https://pace.gatech.edu/', 'PACE'],
+        ['Georgia State University', 'Generic Applications', 'https://hemera.rs.gsu.edu/', 'Campus portal'],
+        ['Indiana University', 'Generic Applications', 'https://red.uits.iu.edu/', 'Research Desktop'],
+        ['NCSA Industry', 'Generic Applications', 'https://www.ncsa.illinois.edu/resources-and-services/industry/', 'NCSA Industry program'],
+        ['New Mexico State University', 'Generic Applications', 'https://ondemand.nmsu.edu/', 'Campus portal'],
+        ['Oklahoma Innovation Institute', 'Chemistry & Engineering'],
+        ['Oklahoma University', 'Chemistry & Engineering', 'https://ondemand.oscer.ou.edu/', 'Campus portal'],
+        ['University of Alabama Birmingham', 'Generic Applications', 'https://docs.rc.uab.edu/cheaha/open_ondemand/', 'Campus portal guide'],
+        ['University of Kentucky', 'Generic Applications', 'https://mcc-ood.ccs.uky.edu/', 'Campus portal'],
+        ['University of South Dakota', 'Chemistry & Bio', 'https://rcg.usd.edu/', 'Research computing'],
+        ['University of Southern Illinois', 'Generic Applications', 'https://oit.siu.edu/rcc/', 'Research computing'],
+        ['University of Utah', 'Chemistry', 'https://ondemand.chpc.utah.edu/', 'Campus portal'],
+        ['Virginia ACCORD', 'Generic Applications', 'https://accord.uvarc.io/', 'ACCORD'],
+        ['West Virginia State University', 'Generic Applications'],
+    ],
+];
+?>
 <div class="row breathing-space">
-      <div class="container">
-        <h1 class="breathing-space">Our Collaborators and Clients</h1>
-        <h3>Domain and Application Gateways</h3>
-        <hr>
-        <table class="col-md-12 table table-condensed breathing space">
-          <thead>
-            <tr>
-              <th>Title</th>
-              <th>Field of Science</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td class="col-md-6"><a href="https://seagrid.org/" target="_blank">SEAGrid Gateway</a></td>
-              <td  class="col-md-6">Chemistry & Engineering</td>
-            </tr>
-            <tr>
-              <td><a href="http://ultrascan.aucsolutions.com/" target="_blank">Ultrascan Gateway</a></td>
-              <td>Biophysics</td>
-            </tr>
-            <!--
-            <tr>
-              <td><a href="https://www.phylo.org/" target="_blank">CIPRES Gateway</a></td>
-              <td>Systematic & Population Biology</td>
-            </tr>
-            <tr>
-              <td><a href="http://www.nsgportal.org/" target="_blank">NSG Gateway</a></td>
-              <td>Neuroscience Biology</td>
-            </tr>
-            -->
-            <tr>
-              <td><a href="https://testdrive.airavata.org/" target="_blank">TestDrive Portal</a></td>
-              <td>Computer & Information Science & Engineering</td>
-            </tr>
-            <tr>
-              <td><a href="https://dreg.dnasequence.org/" target="_blank">dREG Gateway</a></td>
-              <td>Genetics & Nucleic Acids</td>
-            </tr>
-            <tr>
-              <td><a href="https://phasta.scigap.org/" target="_blank">Phasta Gateway</a></td>
-              <td>Mechanical Engineering</td>
-            </tr>
-            <tr>
-              <td><a href="https://simccs.org/" target="_blank">SimCCS Gateway</a></td>
-              <td>Geology Survey</td>
-            </tr>
-            <tr>
-              <td><a href="https://sciencegateway.brylinski.org/" target="_blank">Computational Systems Biology Group(CSBG) Gateway</a></td>
-              <td>Biological Science</td>
-            </tr>
-            <tr>
-              <td><a href="https://gateway.simvascular.org/" target="_blank">SimVascular Gateway</a></td>
-              <td>Cardiovascular Simulation</td>
-            </tr>
-            <tr>
-              <td><a href="https://nanoconfinement.sciencegateways.iu.edu/" target="_blank">IU Nano Confinement Gateway</a></td>
-              <td>Materials Research</td>
-            </tr>
-            <tr>
-              <td><a href="https://www.searchsra.org/" target="_blank">Searching-SRA Gateway</a></td>
-              <td>Bio-informatics and Biology</td>
-            </tr>
-            <!--
-            <tr>
-              <td><a href="http://js-156-155.jetstream-cloud.org/" target="_blank">Longitudinal GWAS gateway</a></td>
-              <td>Biostatistics</td>
-            </tr>
-            -->
-            <tr>
-              <td><a href="http://interactwel.scigap.org/" target="_blank">InterACTWEL Science Gateway</a></td>
-              <td>Natural Resources Management Decisions Support</td>
-            </tr>
-            <tr>
-              <td><a href="https://geochemsim.org/" target="_blank">NextGen Thermodynamics Database Gateway</a></td>
-              <td>Geochemistry & Environmental Science</td>
-            </tr>
-            <tr>
-              <td><a href="https://ampgateway.org/" target="_blank">Atomic and Molecular Physic Gateway</a></td>
-              <td>Atomic, Molecular, and Optical Physics</td>
-            </tr>
-            <tr>
-              <td><a href="https://distantreader.org/" target="_blank">Distant Reader Gateway</a></td>
-              <td>Library Science</td>
-            </tr>
-            <tr>
-              <td><a href="https://www.epw-gateway.cs.binghamton.edu/" target="_blank">Electron-Phonon-Wannier (EPW) Gateway</a></td>
-              <td>Material Science</td>
-            </tr>
-            <!--
-            <tr>
-              <td><a href="https://gemr.scigap.org/" target="_blank">Prostate Cancer Prediction Gateway</a></td>
-              <td>Health Science</td>
-            </tr>
-            -->
-            <tr>
-              <td><a href="https://singlecellgateway.wharton.upenn.edu/" target="_blank">Single Cell RNA Sequencing Gateway</a></td>
-              <td>Genetic Science</td>
-            </tr>
-            <tr>
-              <td><a href="https://futurewater.indiana.edu" target="_blank">Indiana Future Water Gateway</a></td>
-              <td>Hydrology</td>
-            </tr>
-            <tr>
-              <td><a href="https://qusp.mines.edu/" target="_blank">Colorado School of Mines QUSP Gateway</a></td>
-              <td>Quantum Simulation</td>
-            </tr>
-            <tr>
-              <td><a href="http://cinergi.sdsc.edu/geoportal/#searchPanel" target="_blank">Data Discovery Studio</a></td>
-              <td>Geoscience</td>
-            </tr>
-            <tr>
-              <td><a href="https://delta-topology.org/" target="_blank">DELTA Gateway</a></td>
-              <td>Applied Topology in Chemistry</td>
-            </tr>
-            <tr>
-              <td><a href="https://smaltr.org/" target="_blank">SMALTR Gateway</a></td>
-              <td>Chemistry</td>
-            </tr>
-            <tr>
-              <td><a href="https://toppic.sciencegateways.iu.edu/" target="_blank">TopPIC Gateway</a></td>
-              <td>Medicine</td>
-            </tr>
-            <tr>
-              <td><a href="https://geo-gateway.org/geogateway_django_app/#/maptools" target="_blank">Geo Gateway</a></td>
-              <td>Geo Science</td>
-            </tr>
-            <tr>
-              <td><a href="https://bcbportal.medicine.iu.edu/" target="_blank">BCB Gateway</a></td>
-              <td>Medicine</td>
-            </tr>
-            <tr>
-              <td><a href="https://regsnps.ccbb.iupui.edu/" target="_blank">RegSNPs Gateway</a></td>
-              <td>Medicine</td>
-            </tr>
-            <tr>
-              <td><a href="https://immuneportal.ccbb.iupui.edu/" target="_blank">Immune Portal</a></td>
-              <td>Medicine</td>
-            </tr>
-          </tbody>
-        </table>
+  <div class="container">
+    <h1 class="breathing-space">Our Collaborators and Clients</h1>
 
-        <h3>Campus Gateways</h3>
-        <hr>
-        <table class="col-md-12 table table-condensed breathing space">
-          <thead>
-            <tr>
-              <th>Title</th>
-              <th>Field of Science</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td><a href="https://sciencegateway.usd.edu/" target="_blank">South Dakota Gateway</a></td>
-              <td>Chemistry & Bio</td>
-            </tr>
-            <tr>
-              <td class="col-md-6"><a href="https://chemcompute.org/" target="_blank">Sonoma State College</a></td>
-              <td class="col-md-6">Chemistry</td>
-            </tr>
-            <tr>
-              <td><a href="https://cybergateway.iu.edu/" target="_blank">Indiana University Gateway</a></td>
-              <td>Generic Applications</td>
-            </tr>
-            <!--
-            <tr>
-              <td><a href="https://cybergateway.chpc.utah.edu" target="_blank">University of Utah</a></td>
-              <td>Chemistry</td>
-            </tr>
-            -->
-            <tr>
-              <td><a href="http://sciencegateway.oscer.ou.edu/" target="_blank">Oklahoma University</a></td>
-              <td>Chemistry & Engineering</td>
-            </tr>
-            <!--
-            <tr>
-              <td><a href="https://scigw.oii.org/" target="_blank">Oklahoma Innovation Institute</a></td>
-              <td>Chemistry & Engineering</td>
-            </tr>
-            -->
-            <!--
-            <tr>
-              <td><a href="http://sciencegateway.siu.edu" target="_blank">University of Southern Illinois</a></td>
-              <td>Generic Applications</td>
-            </tr>
-            -->
-            <tr>
-              <td><a href="https://hpcgateway.gsu.edu/" target="_blank">Georgia State University</a></td>
-              <td>Generic Applications</td>
-            <tr>
-              <td><a href="https://torana.rc.uab.edu" target="_blank">University of Alabama Birmingham</a></td>
-              <td>Generic Applications</td>
-            </tr>
-            <tr>
-              <td><a href="https://sciencegateway.nmsu.edu/" target="_blank">New Mexico State University</a></td>
-              <td>Generic Applications</td>
-            </tr>
-            <tr>
-              <td><a href="https://accord.hpc.virginia.edu/" target="_blank">Virginia ACCORD Gateway</a></td>
-              <td>Generic Applications</td>
-            </tr>
-            <tr>
-              <td><a href="https://sciencegateway.wvstateu.edu/" target="_blank">West Virginia State University</a></td>
-              <td>Generic Applications</td>
-            </tr>
-            <!--
-            <tr>
-              <td><a href="http://gatech.scigap.org/" target="_blank">Georgia  Institute of Technology</a></td>
-              <td>Generic Applications</td>
-            </tr>
-            -->
-            <tr>
-              <td><a href="http://ncsaindustry.scigap.org/" target="_blank">NCSA Industry Gateway</a></td>
-              <td>Generic Applications</td>
-            </tr>
-            <tr>
-              <td><a href="https://hpcgateway.uky.edu/" target="_blank">University of Kentucky Science Gateway</a></td>
-              <td>Generic Applications</td>
-            </tr>
-            <tr>
-              <td><a href="https://gateway.hive.pace.gatech.edu/" target="_blank">Georgia Institute of Technology Science Gateway</a></td>
-              <td>Generic Applications</td>
-            </tr>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-    </div>
+    <h3>Current Gateways</h3>
+    <hr>
+    <table class="table table-condensed">
+      <thead>
+        <tr>
+          <th class="col-xs-6">Title</th>
+          <th class="col-xs-6">Field of Science</th>
+        </tr>
+      </thead>
+      <tbody>
+        @foreach ($currentGateways as list($title, $field, $url))
+        <tr>
+          <td><a href="{{ $url }}" target="_blank" rel="noopener">{{ $title }}</a></td>
+          <td>{{ $field }}</td>
+        </tr>
+        @endforeach
+      </tbody>
+    </table>
+
+    <h3>Previous Gateways</h3>
+    <hr>
+    <p>These gateways ran with SciGaP in the past. Where the work continues elsewhere, the last column links to it.</p>
+    @foreach ($previousGateways as $group => $gateways)
+    <h4>{{ $group }}</h4>
+    <table class="table table-condensed">
+      <thead>
+        <tr>
+          <th class="col-xs-5">Title</th>
+          <th class="col-xs-4">Field of Science</th>
+          <th class="col-xs-3">Continues at</th>
+        </tr>
+      </thead>
+      <tbody>
+        @foreach ($gateways as $gateway)
+        <tr>
+          <td>{{ $gateway[0] }}</td>
+          <td>{{ $gateway[1] }}</td>
+          <td>@if (isset($gateway[2]))<a href="{{ $gateway[2] }}" target="_blank" rel="noopener">{{ $gateway[3] }}</a>@endif</td>
+        </tr>
+        @endforeach
+      </tbody>
+    </table>
+    @endforeach
+  </div>
+</div>
