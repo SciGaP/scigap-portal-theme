@@ -1,38 +1,37 @@
-<br/>
-<br/>
-<br/>
 <style>
-@media (min-width: 768px) { 
-.logo-seperation{
-	margin-left:100px;
+.footer-logos{
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	gap: 40px;
+	padding: 12px 15px;
+	background: rgba(125,165,175,0.4);
+}
+.footer-logos a{
+	flex: 0 1 110px;
+	text-align: center;
+}
+.footer-logos img{
+	max-width: 100%;
+	max-height: 36px;
+}
+.footer-logos a:first-child img{
+	filter: brightness(0.7); /* its pale letters fade on this background */
+}
+@media (max-width: 767px) {
+.footer-logos{
+	gap: 12px;
 }
 }
 </style>
-<hr class="separation-line"/>
-<div class="col-md-12 text-center" style=" padding: 20px 0 20px 0;">
-	<a href="http://airavata.apache.org/" target="_blank">
-		<img width="200px" src="{{URL::to('/')}}/themes/{{Session::get('theme')}}/assets/img/poweredby-airavata-logo.png">
-	</a>
-	<a href="http://www.nsf.gov/" target="_blank" class="logo-seperation">
-		<img width="200px" src="{{URL::to('/')}}/themes/{{Session::get('theme')}}/assets/img/nsf-logo.png">
-	</a>
-	<a href="https://www.xsede.org/" target="_blank" class="logo-seperation">
-		<img width="160px" src="{{ URL::to('/') }}/themes/{{Session::get('theme')}}/assets/img/powered-by-xsede.gif">
-	</a>
+<div class="footer-logos">
+	<a href="http://airavata.apache.org/" target="_blank"><img src="{{URL::to('/')}}/themes/{{Session::get('theme')}}/assets/img/poweredby-airavata-logo.png" alt="Powered by Apache Airavata"></a>
+	<a href="http://www.nsf.gov/" target="_blank"><img src="{{URL::to('/')}}/themes/{{Session::get('theme')}}/assets/img/nsf-logo.png" alt="National Science Foundation"></a>
+	<a href="https://www.xsede.org/" target="_blank"><img src="{{URL::to('/')}}/themes/{{Session::get('theme')}}/assets/img/powered-by-xsede.gif" alt="Powered by XSEDE"></a>
+	<a href="http://www.uthscsa.edu/" target="_blank"><img src="{{URL::to('/')}}/themes/{{Session::get('theme')}}/assets/img/uthscsa-logo.png" alt="UT Health Science Center San Antonio"></a>
+	<a href="http://www.iu.edu/" target="_blank"><img src="{{URL::to('/')}}/themes/{{Session::get('theme')}}/assets/img/iu-logo.png" alt="Indiana University"></a>
+	<a href="http://www.sdsc.edu/" target="_blank"><img src="{{URL::to('/')}}/themes/{{Session::get('theme')}}/assets/img/sdsc-logo.png" alt="San Diego Supercomputer Center"></a>
 </div>
-<div class="col-md-12 text-center" style="background:rgba(125,165,175,0.4); padding: 20px 0 20px 0;">
-
-	<a href="http://www.uthscsa.edu/" target="_blank">
-		<img width="200px" src="{{URL::to('/')}}/themes/{{Session::get('theme')}}/assets/img/uthscsa-logo.png">
-	</a>
-	<a href="http://www.iu.edu/" target="_blank" class="logo-seperation">
-        <img width="200px" src="{{ URL::to('/') }}/themes/{{Session::get('theme')}}/assets/img/iu-logo.png"/>
-	</a>
-	<a href="http://www.sdsc.edu/" target="_blank" class="logo-seperation">
-		<img width="160px" src="{{URL::to('/')}}/themes/{{Session::get('theme')}}/assets/img/sdsc-logo.png">
-	</a>
-</div>
-
 
 <!-- 
 

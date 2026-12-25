@@ -381,7 +381,7 @@
         <div class="col-md-3 col-sm-3 col-xs-12">
           <div class="wrapper">
             <a href="#" class="portrait-wrapper">                  
-              <img class="portrait" src="img/amit.jpg">
+              <img class="portrait" src="{{URL::to('/')}}/themes/{{Session::get('theme')}}/assets/img/portrait.svg">
               <span class="overlay"><span class="valign"></span><i class="fa fa-linkedin"></i></span>
             </a>
             <div class="text-center">
@@ -393,7 +393,7 @@
         <div class="col-md-3 col-sm-3 col-xs-12">
           <div class="wrapper">
             <a href="https://www.linkedin.com/in/terrischwartz" target="_blank" class="portrait-wrapper">                  
-              <img class="portrait" src="img/terri.jpg">
+              <img class="portrait" src="{{URL::to('/')}}/themes/{{Session::get('theme')}}/assets/img/portrait.svg">
               <span class="overlay"><span class="valign"></span><i class="fa fa-linkedin"></i></span>              
             </a>
             <div class="text-center">
@@ -404,7 +404,7 @@
         <div class="col-md-3 col-sm-3 col-xs-12">
           <div class="wrapper">
             <a href="https://www.linkedin.com/in/kenneth-yoshimoto-1554a43" target="_blank" class="portrait-wrapper">                  
-              <img class="portrait" src="img/kenneth.jpg">
+              <img class="portrait" src="{{URL::to('/')}}/themes/{{Session::get('theme')}}/assets/img/portrait.svg">
               <span class="overlay"><span class="valign"></span><i class="fa fa-linkedin"></i></span>              
             </a>
             <div class="text-center">
@@ -416,7 +416,7 @@
         <div class="col-md-3 col-sm-3 col-xs-12">
           <div class="wrapper">
             <a href="#" class="portrait-wrapper">                  
-              <img class="portrait" src="img/mark.jpg">
+              <img class="portrait" src="{{URL::to('/')}}/themes/{{Session::get('theme')}}/assets/img/portrait.svg">
               <span class="overlay"><span class="valign"></span><i class="fa fa-linkedin"></i></span>              
             </a>
             <div class="text-center">
@@ -428,7 +428,7 @@
         <div class="col-md-3 col-sm-3 col-xs-12">
           <div class="wrapper">
             <a href="https://www.linkedin.com/in/subhashini-sivagnanam-5851b12" target="_blank" class="portrait-wrapper">                  
-              <img class="portrait" src="img/subhashini.jpg">
+              <img class="portrait" src="{{URL::to('/')}}/themes/{{Session::get('theme')}}/assets/img/portrait.svg">
               <span class="overlay"><span class="valign"></span><i class="fa fa-linkedin"></i></span>              
             </a>
             <div class="text-center">
@@ -446,7 +446,7 @@
         <div class="col-md-3 col-sm-3 col-xs-12">
           <div class="wrapper">
             <a href="#" class="portrait-wrapper">                  
-              <img class="portrait" src="img/borries.jpg">
+              <img class="portrait" src="{{URL::to('/')}}/themes/{{Session::get('theme')}}/assets/img/portrait.svg">
               <span class="overlay"><span class="valign"></span><i class="fa fa-linkedin"></i></span>
             </a>
             <div class="text-center">
@@ -457,7 +457,7 @@
         <div class="col-md-3 col-sm-3 col-xs-12">
           <div class="wrapper">
             <a href=" https://www.linkedin.com/in/garyegorbet " target="_blank" class="portrait-wrapper">                  
-              <img class="portrait" src="img/gary.jpg">
+              <img class="portrait" src="{{URL::to('/')}}/themes/{{Session::get('theme')}}/assets/img/portrait.svg">
               <span class="overlay"><span class="valign"></span><i class="fa fa-linkedin"></i></span>              
             </a>
             <div class="text-center">
