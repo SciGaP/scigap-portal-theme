@@ -1,4 +1,16 @@
 <title>SciGaP</title>
+<style>
+/* On phones the button of this bar opens the menu of the portal too */
+@media (max-width: 767px) {
+.pga-header .navbar-header, .pga-header .navbar-nav:first-child > li:first-child{
+	display: none;
+}
+.pga-header .navbar{
+	min-height: 0;
+	border: 0;
+}
+}
+</style>
 <div id="navbar" class="navbar navbar-inverse">
       <div class="container-fluid">
         <div class="navbar-header">
